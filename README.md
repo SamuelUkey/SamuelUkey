@@ -41,7 +41,7 @@ An ESP32 desktop companion with animated OLED eyes, a Wi-Fi/NTP clock, touch int
 
 **Stack:** ESP32 · Embedded C · TTP223 · SSD1306 OLED · WS2812B · Servos · DFPlayer Mini · KiCad
 
-### 🗣️ [Miku AI Assistant](https://github.com/SamuelUkey/Miku)
+### 🗣️ [Miku AI Assistant](https://github.com/SamuelUkey/Personal-Assistant)
 An Android voice assistant with offline “Hey Miku” wake-word detection, English/Hinglish command parsing, alarms, timers, tasks, messaging, and optional AI answers. Public project showcase — full source is private and available on request.
 
 **Stack:** Kotlin · Android SDK · Vosk · OkHttp · Accessibility Service · Quick Settings Tile
